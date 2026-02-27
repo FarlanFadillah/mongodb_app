@@ -20,7 +20,7 @@
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/mongodb_app
+git clone https://github.com/farlanfadillah/mongodb_app
 cd mongodb_app
 ```
 

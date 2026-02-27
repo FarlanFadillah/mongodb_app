@@ -71,12 +71,13 @@ http://localhost:3000
 ## 🗂️ Project Structure (Feature-Based)
 
 ```
-/modules
-  /clients
-  /auth
-  /alas-hak
-  /address
-/dbs
+/src
+    /middlewares
+    /modules
+        /orders
+        /products
+        /users
+    /utils
 ```
 
 # 🌐 How to Use the REST API
@@ -99,7 +100,7 @@ Before accessing protected routes, you need to authenticate.
 
 ```json
 {
-  "username": "admin",
+  "_id": "admin",
   "password": "password123",
   "first_name": "your first name",
   "last_name": "your last name (optional)",
@@ -115,7 +116,7 @@ Before accessing protected routes, you need to authenticate.
 
 ```json
 {
-  "username": "admin",
+  "_id": "admin",
   "password": "password123"
 }
 ```
